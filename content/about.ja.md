@@ -31,16 +31,25 @@ date = "2024-11-26"
 
 ## 受賞歴
 
-* 2015年3月20日 京都大学 平成26年度工学研究科長賞(高大連携事業【学びコーディネータ】による教育活動への貢献)
+* 2015年3月20日 京都大学 [平成26年度工学研究科長賞](https://www.t.kyoto-u.ac.jp/ja/news-events/news/admg/h270320)(高大連携事業【学びコーディネータ】による教育活動への貢献)
 * 2015年5月21日 システム制御情報学会 2015年度学会賞 論文賞 (星野光, 薄良彦, 引原隆士)
 * 2015年6月13日 電子情報通信学会 非線形問題研究会第2回(2014年度)NLP発表奨励賞
-* 2016年5月25日 システム制御情報学会 SCI'16学生発表賞
+* 2016年5月25日 システム制御情報学会 [SCI'16学生発表賞](https://sci16.iscie.or.jp/award/)
 * 2016年11月27日 Finalist of NOLTA 2016 Best Student Paper Award
 * 2016年12月6日 第59回自動制御連合講演会優秀発表賞
 * 2022年6月22日 Asian Journal of Control Outstanding Reviewers of 2021
 * 2023年1月27日 電気学会 2022年電子・情報・システム部門技術委員会奨励賞
 * 2024年11月4日 2024 IEEE Industrial Electronics and Applications Conference (IEACon) Best Paper Award
-* 2026年7月22日 令和8年度兵庫県立大学研究活動教員表彰 若手研究活動賞
+* 2026年7月22日 [令和8年度兵庫県立大学研究活動教員表彰 若手研究活動賞](https://www.u-hyogo.ac.jp/about/award/activities/)
+
+### 指導に関わった学生の受賞
+
+主指導教員: 古谷栄光 教授
+
+* 2025年3月2日 [姫路工業俱楽部賞(院生の部) 優秀賞](https://www.himejikgclub.org/2025/03/13/himejikougyouclub_senkoukai_kekka/) (重松克哉)
+* 2026年1月10日 [2025年度 計測自動制御学会関西支部・システム制御情報学会シンポジウム 優秀発表賞](https://www.sice.or.jp/org/kansai/25/sice-iscie-symp2025/) (持丸祥摩)
+* 2026年1月22日 [2025年 IEEE PES Japan Joint Chapter Student Best Paper Award](https://www.ieee-jp.org/section/tokyo/chapter/PE-31/#SBPA2025) (萬谷太陽)
+* 2026年3月7日 [姫路工業俱楽部賞(院生の部) 優秀賞](https://www.himejikgclub.org/2026/03/10/himejikougyouclubshou202603/) (萬谷太陽)
 
 ## 研究助成
 
